@@ -79,7 +79,7 @@ Removes a loaded fsa:
 
 ### build
 Starts an interactive script to build a fsa:  
-	Usage:
+	Usage:  
 	```
 	build fsaName
 	```  
