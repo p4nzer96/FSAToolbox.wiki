@@ -15,94 +15,94 @@
 
 ### changepath: 
 Changes the current working path
-	Usage:
+	Usage:  
 	```
 	changepath newpath
-	```
-	Example:
+	```  
+	Example:  
 	```
 	changepath "C:/Automata"
-	```
-	Notes:
+	```  
+	Notes:  
 	In windows use // instead or /, like: C://Automata
 	or put the path inside brakets, like: "C:/Automata"
 
 ### path:
-Prints the current working path:
-	Usage:
+Prints the current working path:  
+	Usage:  
 	```
 	path
-	```
-### load:
-Loads a fsa:
-	Usage:
+	```  
+### load:  
+Loads a fsa:  
+	Usage:  
 	```
 	load fsaName fileName
-	```
-	Example:
+	```  
+	Example:  
 	```
 	load G0 G0.fsa
-	```
-	Notes:
-	- This command can load from the current working path or from an absolute path.
-	- If the fsaName is not specified, the fsa will be loaded with the file name.
-	- .fsa, .txt and .json extensions are supported.
-	Other examples:
-		load G0.txt (loads G0.txt from the current path with G0 as the name)
-		load "C:\Automata\G0.fsa" (loads G0.fsa with G0 as the name)
+	```  
+	Notes:  
+	- This command can load from the current working path or from an absolute path.  
+	- If the fsaName is not specified, the fsa will be loaded with the file name.  
+	- .fsa, .txt and .json extensions are supported.  
+	Other examples:  
+		load G0.txt (loads G0.txt from the current path with G0 as the name)  
+		load "C:\Automata\G0.fsa" (loads G0.fsa with G0 as the name)  
 		
 
 ### save:
-Saves a fsa to a file:
-	Usage:
+Saves a fsa to a file:  
+	Usage:  
 	```
 	save fsaToSave nameOfTheFile
-	```
-	Example:
+	```  
+	Example:  
 	```
 	save G0
-	```
-	Optional Arguments:
-	-a Use absolute path, used to save an fsa not in the current working directory.
+	```  
+	Optional Arguments:  
+	-a Use absolute path, used to save an fsa not in the current working directory.  
 	Example: save "C:/Automata" -a
 
 ### rm
-Removes a loaded fsa:
-	Usage:
+Removes a loaded fsa:  
+	Usage:  
 	```
 	rm fsaName
-	```
-	Example:
+	```  
+	Example:  
 	```
 	rm G0
-	```
+	```  
 
 ### build
-Starts an interactive script to build a fsa:
+Starts an interactive script to build a fsa:  
 	Usage:
 	```
 	build fsaName
-	```
-	Example:
+	```  
+	Example:  
 	```
 	build G0
-	```
+	```  
 ### show
-Prints the structure of the fsa:
-	Usage:
+Prints the structure of the fsa:  
+	Usage:  
 	```
 	show fsaName
-	```
-	Example:
+	```  
+	Example:  
 	```
 	show G0
-	```
+	```  
 ### list
-Print the list of the loaded FSAs.
-	Usage:
+Print the list of the loaded FSAs.  
+	Usage:  
 	```
 	list
-	```
+	```  
 
 
 ## Fsa edit
@@ -118,85 +118,85 @@ Print the list of the loaded FSAs.
 | editevent | Edit event                                |
 
 ### addstate
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ### rmstate
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ### addevent
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ### rmevent
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ### addtrans
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ### rmtrans
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ### elist
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ### editevent
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ## Fsa analysis
 | commands | description                         |
 | -------- | ----------------------------------- |
@@ -208,65 +208,65 @@ Prints the structure of the fsa:
 | reverse  | Compute if a fsa is reversable                                    |
 
 ### reach
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ### coreach
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ### blocking
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ### trim
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ### dead
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ### reverse
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ## Fsa functions
 | commands   | description                                        |
 | ---------- | -------------------------------------------------- |
@@ -277,52 +277,52 @@ Prints the structure of the fsa:
 | supervisor | Compute the supervisor of a fsa                                                   |
 
 ### cc
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ### fm
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ### diag
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ### nfa2dfa
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
-	```
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
+	```  
 ### supervisor
-Prints the structure of the fsa:
-	Usage:
-	```
-	-
-	```
-	Example:
-	```
-	-
+Prints the structure of the fsa:  
+	Usage:  
+	```  
+	-  
+	```  
+	Example:  
+	```  
+	-  
 	```
