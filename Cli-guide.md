@@ -118,85 +118,91 @@ Print the list of the loaded FSAs.
 | editevent | Edit event                                |
 
 ### addstate
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+Adds a state to a fsa:  
+Usage:  
+```  
+addstate fsa_name state_name  
+```  
+Example:  
+```  
+addstate G0 x0  
+```  
+Optional arguments:
+-i set state as initial  
+-f set state as final  
+-fb set state as forbidden  
 ### rmstate
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+Removes a state from a fsa:  
+Usage:  
+```  
+rmstate fsa_name state_name  
+```  
+Example:  
+```  
+rmstate G0 x0  
+```  
 ### addevent
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+Adds an event to a fsa:  
+Usage:  
+```  
+addevent fsa_name event_name  
+```  
+Example:  
+```  
+addevent G0 a  
+```  
 ### rmevent
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+Removes a event from a fsa:  
+Usage:  
+```  
+rmevent fsa_name event_name  
+```  
+Example:  
+```  
+rmevent G0 a  
+```  
 ### addtrans
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+Add a transition in a fsa:  
+Usage:  
+```  
+addtrans fsa_name initial_state event final_state  
+```  
+Example:  
+```  
+addtrans G0 x0 a x1  
+```  
 ### rmtrans
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+Removes a transition from a fsa:  
+Usage:  
+```  
+rmtrans fsa_name initial_state event final_state  
+```  
+Example:  
+```  
+rmtrans G0 x0 a x1  
+```  
 ### elist
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+List events:  
+Usage:  
+```  
+elist  
+```  
+
 ### editevent
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+This function is used to edit an event that is loaded in the event list:  
+Usage:  
+```  
+editevent event-name -options  
+```  
+Options:
+- o set the event as observable
+- c set the event as controllable
+- f set the event as a fault event
+Example:  
+```  
+editevent a -i  
+```  
+
 ## Fsa analysis
 | commands | description                         |
 | -------- | ----------------------------------- |
@@ -208,65 +214,65 @@ Prints the structure of the fsa:
 | reverse  | Compute if a fsa is reversable                                    |
 
 ### reach
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+This functions computes the reachability of a fsa:  
+Usage:  
+```  
+reach fsa_name  
+```  
+Example:  
+```  
+reach G0  
+```  
 ### coreach
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+This functions computes the co-reachability of a fsa:  
+Usage:  
+```  
+coreach fsa_name  
+```  
+Example:  
+```  
+coreach G0  
+```  
 ### blocking
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+This functions computes if the fsa is blocking:  
+Usage:  
+```  
+blocking fsa_name  
+```  
+Example:  
+```  
+blocking G0  
+```  
 ### trim
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+This functions computes if the fsa is trim:  
+Usage:  
+```  
+trim fsa_name  
+```  
+Example:  
+```  
+trim G0  
+```  
 ### dead
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+This functions computes if the fsa is dead:  
+Usage:  
+```  
+dead fsa_name  
+```  
+Example:  
+```  
+dead G0  
+```  
 ### reverse
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+This functions computes if the fsa is reversible:  
+Usage:  
+```  
+reverse fsa_name  
+```  
+Example:  
+```  
+reverse G0  
+```  
 ## Fsa functions
 | commands   | description                                        |
 | ---------- | -------------------------------------------------- |
@@ -277,52 +283,58 @@ Prints the structure of the fsa:
 | supervisor | Compute the supervisor of a fsa                                                   |
 
 ### cc
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+This functions computes the concurrent composition between two FSAs:  
+Usage:  
+```  
+cc output_fsa input1_fsa input2_fsa
+```  
+Optional arguments:
+-v verbose output, this will print the steps of the algorithm
+Example:  
+```  
+cc G2 G0 G1  
+```  
 ### fm
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+This functions computes the fault monitor of the given fsa:  
+Usage:  
+```  
+fm output_fsa input_fsa
+```  
+Example:  
+```  
+fm G1 G0  
+```  
 ### diag
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+This function computes the diagnoser of a fsa:  
+Usage:  
+```  
+diag output_fsa input_fsa
+```  
+Optional arguments:
+-v verbose output, this will print the steps of the algorithm
+Example:  
+```  
+diag G1 G0  
+```  
 ### nfa2dfa
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```  
+This functions computes the equivalent DFA of the given NFA:  
+Usage:  
+```  
+nfa2dfa output_fsa input_fsa  
+```  
+Example:  
+```  
+nfa2dfa G1 G0  
+```  
 ### supervisor
-Prints the structure of the fsa:  
-	Usage:  
-	```  
-	-  
-	```  
-	Example:  
-	```  
-	-  
-	```
+This functions computes the supervisor of an automaton G, given the specification automaton H:  
+Usage:  
+```  
+supervisor output_fsa automaton_name specif_automaton_name  
+```  
+Optional arguments:
+-v verbose output, this will print the steps of the algorithm
+Example:  
+```  
+supervisor G1 G0 H  
+```
