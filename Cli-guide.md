@@ -8,7 +8,7 @@
 | path       | Prints the current working path             |
 | load       | Loads a fsa                                 |
 | save       | Saves a fsa to a file                       |
-| rm         | Removes a loaded fsa                        |
+| rem        | Removes a loaded fsa                        |
 | build      | Starts an interactive script to build a fsa |
 | show       | Prints the structure of the fsa             |
 | list       | Print the list of the loaded FSAs           | 
@@ -66,15 +66,15 @@ Saves a fsa to a file:
 	-a Use absolute path, used to save an fsa not in the current working directory.  
 	Example: save "C:/Automata" -a
 
-### rm
+### remove
 Removes a loaded fsa:  
 	Usage:  
 	```
-	rm fsaName
+	remove fsaName
 	```  
 	Example:  
 	```
-	rm G0
+	remove G0
 	```  
 
 ### build
