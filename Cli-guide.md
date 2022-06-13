@@ -110,6 +110,7 @@ Print the list of the loaded FSAs.
 | --------- | ------------------------------- |
 | addstate  | Adds a state to a fsa           |
 | rmstate   | Removes a state from a fsa      |
+| editstate | Edit state
 | addevent  | Adds an event to a fsa          |
 | rmevent   | Removes a event from a fsa      |
 | addtrans  | Add a transition in a fsa       |
@@ -140,6 +141,22 @@ rmstate fsa_name state_name
 Example:  
 ```  
 rmstate G0 x0  
+```  
+### editstate
+Edits an event inside of a fsa:  
+Usage:  
+```  
+editstate fsa_name state_name -options  
+```  
+Options:  
+```  
+-i set the state as initial  
+-f set the state as final  
+-fb set the state as forbidden 
+```   
+Example:  
+```  
+editstate G0 x0 -i
 ```  
 ### addevent
 Adds an event to a fsa:  
