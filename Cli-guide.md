@@ -1,11 +1,12 @@
 # How to use the CLI
 
 # Commands
-## ??
+## Basic commands 
 | commands   | description                                 |
 | ---------- | ------------------------------------------- |
-| changepath | Changes the default path                    |
-| path       | Prints the current working path             |
+| chdir      | Changes the default path                    |
+| showdir    | Prints the current working path             |
+| ldir       | Show the content of the current working directory |
 | load       | Loads a fsa                                 |
 | save       | Saves a fsa to a file                       |
 | remove     | Removes a loaded fsa                        |
