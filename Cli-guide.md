@@ -15,7 +15,7 @@
 | list       | Print the list of the loaded FSAs           | 
 
 ### changepath: 
-Changes the current working path
+**Description* Changes the current working path
 	Usage:  
 	```
 	changepath newpath
