@@ -22,11 +22,8 @@
 	```  
 	Example:  
 	```
-	changepath "C:/Automata"
+	changepath C:/Automata
 	```  
-	Notes:  
-	In windows use // instead or /, like: C://Automata
-	or put the path inside brakets, like: "C:/Automata"
 
 ### path:
 Prints the current working path:  
