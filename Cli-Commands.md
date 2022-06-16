@@ -1,5 +1,3 @@
-# How to use the CLI
-
 # Commands
 ## Basic commands 
 | commands   | description                                 |
