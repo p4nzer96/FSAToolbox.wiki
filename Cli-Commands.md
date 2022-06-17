@@ -155,7 +155,7 @@ Commands used to create / delete a FSA
  list
  ```  
 
-## Fsa edit
+# Fsa edit
 
 Commands used to edit a FSA
 
@@ -328,7 +328,7 @@ editevent event-name -options
 editevent a -i  
 ```  
 
-## Fsa analysis
+# Fsa analysis
 
 Functions used to analyze the properties of a FSA
 
@@ -436,7 +436,7 @@ reverse fsa_name
 reverse G0  
 ```  
 
-## Fsa functions
+# Fsa functions
 
 Commands used to call functions on FSA
 
