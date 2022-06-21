@@ -440,13 +440,30 @@ reverse G0
 
 Commands used to call functions on FSA
 
-| commands   | description                                        |
-| ---------- | -------------------------------------------------- |
-| cc         | Compute the concurrent composition between two fsa |
-| fm         | Compute the fault monitor of a fsa                 |
-| diag       | Compute the diagnoser of a fsa                     |
-| nfa2dfa    | Compute the equivalent dfa of a nfa                |
-| supervisor | Compute the supervisor of a fsa                    |
+| commands   | description                                         |
+| ---------- | --------------------------------------------------  |
+| trimfsa    | Computes the trim of a fsa                          |
+| cc         | Computes the concurrent composition between two fsa |
+| fm         | Computes the fault monitor of a fsa                 |
+| diag       | Computes the diagnoser of a fsa                     |
+| nfa2dfa    | Computes the equivalent dfa of a nfa                |
+| supervisor | Computes the supervisor of a fsa                    |
+
+## trimfsa
+
+**Description:** This functions computes the trim of a FSA
+
+**Usage:**  
+
+```text
+trimfsa input_fsa
+```
+
+**Example:**  
+
+```text
+trimfsa G2  
+```  
 
 ## cc
 
@@ -460,6 +477,7 @@ cc output_fsa input1_fsa input2_fsa
 
 Optional arguments:
 -v verbose output, this will print the steps of the algorithm
+
 **Example:**  
 
 ```text
