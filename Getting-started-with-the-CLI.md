@@ -44,7 +44,7 @@ The examples should show up. (Note: the examples show in the image can change on
 Now load the fsa "G0.json" with the command
 
 ```
-load G.fsa
+load G0.json
 ```
 We can see the loaded FSAs with the command:
 ```
@@ -73,7 +73,6 @@ reverse G
 
 # Build an FSA
 There are several ways to build a fsa file that can be used inside the tool.  
-The tool works with .fsa files, which are .json files that can be edited manually (not recommended).  
 The tool can also load .txt files generated with the Desuma software.  
 Furthermore, an FSA can be build directly inside the tool by using the command:
 ```
