@@ -41,7 +41,7 @@ ldir
 
 The examples should show up. (Note: the examples show in the image can change on different releases of the tool)
 
-Now load the fsa "G.fsa" with the command
+Now load the fsa "G0.json" with the command
 
 ```
 load G.fsa
