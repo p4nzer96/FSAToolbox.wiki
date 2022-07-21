@@ -141,14 +141,14 @@ show G2
 
 and/or save it to file:
 ```
-save G2 G2.fsa
+save G2 G2.json
 ```
 Where:
 - G2 is the name of the FSA that we want to save;
-- G2.fsa is the name of the file.  
+- G2.json is the name of the file.  
 Note: to save the FSA in a different location we can change the default location or put the full path like:
 ```
-save G2 C:\Users\Username\Desktop\G2.fsa
+save G2 C:\Users\Username\Desktop\G2.json
 ```
 
 # Loaded FSAs, events and path management
