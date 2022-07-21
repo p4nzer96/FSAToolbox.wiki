@@ -60,12 +60,12 @@ show G
 We can, for example compute the proprieties of the FSA with the commands:
 
 ```
-reach G
-coreach G
-blocking G
-trim G
-dead G
-reverse G
+reach G0
+coreach G0
+blocking G0
+trim G0
+dead G0
+reverse G0
 
 ```
 
@@ -76,16 +76,16 @@ There are several ways to build a fsa file that can be used inside the tool.
 The tool can also load .txt files generated with the Desuma software.  
 Furthermore, an FSA can be build directly inside the tool by using the command:
 ```
-build G
+build G0
 ```
-Where "G" is the name of the FSA.  
+Where "G0" is the name of the FSA.  
 
 Let's consider the example:  
 ![example_automaton1](images/Getting_started/example_automaton_1.jpg)
 
 First of all, start the interactive procedure with the command:
 ```
-build G
+build G0
 ```
 ![states](images/Getting_started/states.jpg)
 The tool will ask first the list of the states.  
@@ -111,7 +111,7 @@ At the end, insert "-" and press ENTER to finish.
 
 We can now show our new FSA:  
 ```
-show G
+show G0
 ```
 
 ![builtFSA](images/Getting_started/builtFSA.jpg)
