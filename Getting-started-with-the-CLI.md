@@ -80,7 +80,7 @@ For this example, let's consider two FSAs:
 ![example2](images/Getting_started/example_automaton_2.jpg)
 
 These are present in the example folder as G0.txt and G1.txt, so we can directly load them:
-![cc_load](images/Getting_started/cc_ex%20load.jpg)
+![cc_load](images/Getting_started/cc_ex%20load2.jpg)
 
 Note: if you have G0 already in memory, the software will ask permission to overwrite it. Insert "y" to grant the permission.  
 
