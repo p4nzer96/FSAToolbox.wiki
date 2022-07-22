@@ -53,7 +53,7 @@ We can print the FSA with the command:
 ```
 show G0
 ```
-![show](images/Getting_started/show.jpg)
+![show](images/Getting_started/show.jpg)  
 We can, for example compute the proprieties of the FSA with the commands:
 
 ```
@@ -72,6 +72,7 @@ reverse G0
 The software can load .txt or .json files manually created or generated with the excel-like interface (not packaged in this install).  
 Another way is to use the wizard inside the software ("build" command).  
 
+Guide to create a txt file: [credits to Gianni Litarru https://github.com/JonnyLit]
 ![How to create a txt](https://github.com/p4nzer96/Automi/blob/main/GUI_tkintertable/images/popup_example_how_to_populate_the_txt_file.png)
 
 # Using FSA functions
