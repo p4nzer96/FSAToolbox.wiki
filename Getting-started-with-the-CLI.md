@@ -72,13 +72,16 @@ reverse G0
 The software can load .txt or .json files manually created or generated with the excel-like interface (not packaged in this install).  
 Another way is to use the wizard inside the software ("build" command).  
 
+![How to create a txt](https://github.com/p4nzer96/Automi/blob/main/GUI_tkintertable/images/popup_example_how_to_populate_the_txt_file.png)
 
 # Using FSA functions
 For this example, let's consider two FSAs:
 ![example2](images/Getting_started/example_automaton_2.jpg)
 
-We can build them in the tool or load them from the given examples:
+These are present in the example folder as G0.txt and G1.txt, so we can directly load them:
 ![cc_load](images/Getting_started/cc_ex%20load.jpg)
+
+Note: if you have G0 already in memory, the software will ask permission to overwrite it. Insert "y" to grant the permission.  
 
 Now to compute the concurrent composition between the two FSAs use the command:
 ```
@@ -116,18 +119,14 @@ To see this list, use the command:
 ```
 list
 ```
-All the events proprieties are synchronized, this means that we cannot have an event "a" observable in one FSA and an event "a" not observable in another FSA.
-
-When a conflict is found (building or loading a FSA), a prompt will be shown to choose the proprieties that we want to keep:
-![eventproprconfl](images/Getting_started/events_prop_conflict.jpg)
-We can select with "1" or "2" the desired proprieties.
-
-We can list all the events that are currently loaded with the command:
+To remove a FSA from memory use the command:  
 ```
-elist
+remove G0
 ```
-This will show all the events with their relative proprieties:
-![elist](images/Getting_started/elist.jpg)
+Or to remove everything:
+```
+clear
+```
 
 ## Path
 This path is used to load and save FSAs rapidly, without putting the full path of the file.  
@@ -149,6 +148,6 @@ We can also see the files that are inside the current path with:
 ```
 ldir
 ```
-![ldir_2](images/Getting_started/ldir2.jpg)
+![ldir_2](images/Getting_started/ldir.jpg)
 
 For other functionalities use the "help" command to list the available ones.
