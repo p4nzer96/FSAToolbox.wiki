@@ -7,6 +7,3 @@ The library can be used by itself with a python interpreter or by the two provid
 ### Do you need help to use the CLI? 
 Go to:  
 https://github.com/p4nzer96/Automi/wiki/Getting-started-with-the-CLI  
-to find some examples or to  
-https://github.com/p4nzer96/Automi/wiki/Cli-Commands  
-to find a list of all possible commands.
