@@ -1,5 +1,5 @@
 
-# Basic commands (Outdated version, please use "help" inside the program)
+# Basic commands
 
 Commands used to create / delete a FSA
 
