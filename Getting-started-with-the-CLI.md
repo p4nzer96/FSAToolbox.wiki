@@ -28,7 +28,7 @@ Start the tool by running FsaToolbox in the desktop (or by running the script, i
 
 The software comes packaged with some examples. These are saved in the "Examples" folder inside the installation path.  
 
-Upon the first run, the example folder should be already selected, we can show the example FSAs by typing:  
+Upon the first run, the example folder should be already selected, we can show the example FSA by typing:  
 
 ```
 ldir
@@ -43,7 +43,7 @@ Now load the fsa "G0.txt" with the command
 ```
 load G0.txt
 ```
-We can see the loaded FSAs with the command:
+We can see the loaded FSA with the command:
 ```
 list
 ```
@@ -76,7 +76,7 @@ Guide to create a txt file: [credits to Gianni Litarru https://github.com/JonnyL
 ![How to create a txt](https://github.com/p4nzer96/Automi/blob/main/GUI_tkintertable/images/popup_example_how_to_populate_the_txt_file.png)
 
 # Using FSA functions
-For this example, let's consider two FSAs:
+For this example, let's consider two FSA:
 ![example2](images/Getting_started/example_automaton_2.jpg)
 
 These are present in the example folder as G0.txt and G1.txt, so we can directly load them:
@@ -84,7 +84,7 @@ These are present in the example folder as G0.txt and G1.txt, so we can directly
 
 Note: if you have G0 already in memory, the software will ask permission to overwrite it. Insert "y" to grant the permission.  
 
-Now to compute the concurrent composition between the two FSAs use the command:
+Now to compute the concurrent composition between the two FSA use the command:
 ```
 cc G2 G0 G1
 ```
@@ -112,10 +112,10 @@ Note: to save the FSA in a different location we can change the default location
 save G2 C:\Users\Username\Desktop\G2.txt
 ```
 
-# Loaded FSAs, events and path management
+# Loaded FSA, events and path management
 
-## FSAs management
-When we load or build a FSA, they will go on a list of "loaded FSA". Of course we can use the functions only on loaded FSAs.  
+## FSA management
+When we load or build a FSA, they will go on a list of "loaded FSA". Of course we can use the functions only on loaded FSA.  
 To see this list, use the command:
 ```
 list
@@ -130,7 +130,7 @@ clear
 ```
 
 ## Path
-This path is used to load and save FSAs rapidly, without putting the full path of the file.  
+This path is used to load and save FSA rapidly, without putting the full path of the file.  
 By default the software selects the Example folder inside the installation path.  
 The path is printed when the tool is started, but can be printed with the command:
 ```
